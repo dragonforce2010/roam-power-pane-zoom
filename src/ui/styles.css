@@ -1,0 +1,6 @@
+/* Pane Zoom — scoped to .pzm-* */
+.pzm-control { align-items: center; margin: 0 4px; }
+.pzm-control .bp3-button { min-width: 24px; }
+.pzm-value { font-variant-numeric: tabular-nums; font-size: 12px !important; min-width: 44px !important; }
+.pzm-value--active { color: #2d72d2 !important; font-weight: 700; }
+.pzm-sidebar-host { display: flex; justify-content: flex-end; padding: 2px 8px 0; }
