@@ -1,14 +1,18 @@
 # Roam Power Pane Zoom
 
-**Zoom the main page and the sidebars independently. Big comfortable text while you write, small dense references on the side — one click, remembered per device.**
+**Big text where you write, small text where you look things up. Zoom the main page and the sidebars separately, with − and + right in the top bar.**
 
-![Roam Power Pane Zoom](docs/media/hero.png)
+![Roam Power Pane Zoom](https://raw.githubusercontent.com/dragonforce2010/roam-power-pane-zoom/main/docs/media/market.gif)
+
+- 🔍 **Two zooms, not one.** The browser zooms everything; this zooms the pane you mean.
+- 🎛️ **Presets for writing, reading and dense notes.**
+- 💻 **Remembers each device,** so your laptop and your monitor can differ.
 
 ▶ **[Watch the demo on YouTube](https://youtu.be/4cN6sGxDxw4)** · [All 10 Roam Power plugins in 50 seconds](https://youtu.be/i9vgICCSAX0)
 
-[简体中文说明](README.zh-CN.md)
+[简体中文说明](https://github.com/dragonforce2010/roam-power-pane-zoom/blob/main/README.zh-CN.md)
 
-## Why
+## The details
 
 - **Asked for twice in the Roam community.** Browser zoom and theme font sizes are global; this is per pane.
 - **Controls where you look.** `− 110% +` in the top bar for the page and above the right sidebar for the sidebar; click the number to reset.
@@ -26,7 +30,7 @@
 1. Use `−` / `+` in the top bar (main page) and above the right sidebar.
 2. Open the ▾ menu for presets: Writing, Reading, Dense; or reset all.
 
-![demo](docs/media/demo.gif)
+![Roam Power Pane Zoom](https://raw.githubusercontent.com/dragonforce2010/roam-power-pane-zoom/main/docs/media/hero.png)
 
 ## Commands
 
